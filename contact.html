@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved | Twin Cities Animal Rescue</title>
+    <meta name="description" content="Ask Twin Cities Animal Rescue about adoption, fostering, or volunteering.">
+    <link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a href="index.html" aria-label="Twin Cities Animal Rescue home">
+            <img src="assets/rescue-logo_c.png" alt="Twin Cities Animal Rescue logo">
+        </a>
+        <h1>Get Involved</h1>
+        <p>Talk with our team.</p>
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Adoption, Foster, and Volunteer</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" aria-current="page">Get Involved</a></li>
+            </ul>
+        </nav>
+    </header>
+ 
+    <main id="main-content">
+        <section class="content-section" aria-labelledby="contact-intro-heading">
+            <h2 id="contact-intro-heading">How can we help?</h2>
+            <p>Want to adopt, foster, or volunteer? Use this form to tell us a little about yourself. Our team can explain what to do next.</p>
+        </section>
+ 
+        <section class="content-section" aria-labelledby="interest-form-heading">
+            <h2 id="interest-form-heading">Interest form</h2>
+            <form data-demo-form method="post" novalidate>
+                <fieldset>
+                    <legend>Your contact information</legend>
+                    <p>
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required minlength="2" aria-describedby="name-error">
+                        <span class="field-error" id="name-error"></span>
+                    </p>
+                    <p>
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+                        <span class="field-error" id="email-error"></span>
+                    </p>
+                </fieldset>
+ 
+                <fieldset>
+                    <legend>Your interest</legend>
+                    <p>
+                        <label for="interest">What are you interested in?</label>
+                        <select id="interest" name="interest" required aria-describedby="interest-error">
+                            <option value="">Choose an option</option>
+                            <option value="adoption">Adoption</option>
+                            <option value="foster">Fostering</option>
+                            <option value="volunteer">Volunteering</option>
+                        </select>
+                        <span class="field-error" id="interest-error"></span>
+                    </p>
+                    <p>
+                        <label for="availability">When are you usually free?</label>
+                        <select id="availability" name="availability" required aria-describedby="availability-error">
+                            <option value="">Choose an option</option>
+                            <option value="weekdays">Weekdays</option>
+                            <option value="weekends">Weekends</option>
+                            <option value="evenings">Evenings</option>
+                            <option value="flexible">My schedule can change</option>
+                        </select>
+                        <span class="field-error" id="availability-error"></span>
+                    </p>
+                    <p>
+                        <label for="experience">Tell us about your experience with pets</label>
+                        <textarea id="experience" name="experience" rows="3" maxlength="600" placeholder="For example, tell us about pets you have cared for."></textarea>
+                    </p>
+                    <p>
+                        <label for="message">Is there anything else we should know?</label>
+                        <textarea id="message" name="message" rows="4" required minlength="10" maxlength="1000" aria-describedby="message-error"></textarea>
+                        <span class="field-error" id="message-error"></span>
+                    </p>
+                </fieldset>
+ 
+                <p>
+                    <button type="submit">Check form</button>
+                </p>
+                <p class="form-note">This is a demo form. Your interest and availability are saved in this browser. The form does not send your answers.</p>
+                <section class="interest-guide" aria-labelledby="guide-title" aria-live="polite">
+                    <h3 id="guide-title">A little help for your next step</h3>
+                    <p id="guide-copy">Choose what you are interested in and when you are free to see a simple next step.</p>
+                </section>
+                <p id="storage-status" class="form-status" role="status" aria-live="polite"></p>
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+ 
+        <section class="content-section" aria-labelledby="visit-heading">
+            <h2 id="visit-heading">Serving the Twin Cities</h2>
+            <p>Choose adoption, fostering, or volunteering in the form. No phone number or email was given for this project.</p>
+        </section>
+    </main>
+ 
+    <footer>
+        <p>Twin Cities Animal Rescue</p>
+        <p>Thanks for helping animals.</p>
+    </footer>
+    <script src="form-validation.js?v=4" defer></script>
+</body>
+</html>
